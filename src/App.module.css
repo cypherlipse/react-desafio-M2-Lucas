@@ -1,0 +1,15 @@
+.app {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+.contador {
+  text-align: center;
+  font-weight: bold;
+}
